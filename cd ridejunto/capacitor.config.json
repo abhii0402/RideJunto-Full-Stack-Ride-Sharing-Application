@@ -1,0 +1,10 @@
+{
+  "appId": "com.ridejunto.appndefined",
+  "appName": "ridejunto",
+  "webDir": "dist",
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": false
+    }
+  }
+}
