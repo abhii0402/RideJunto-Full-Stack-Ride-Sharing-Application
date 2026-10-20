@@ -1,7 +1,7 @@
 # Rideshare
 
 A mobile ride-sharing application that connects riders and drivers. Built with React, Vite, and Capacitor for seamless cross-platform experience.
-
+Author- Abhishek Shukla
 ## Features
 
 - 🚗 **Find & Offer Rides** - Browse available rides or offer your own
